@@ -1,112 +1,55 @@
 <div align="center">
 
-<img src="profile.jpg" alt="Abdelhamid Ibrahim" width="180" />
+# Abdelhamid Ibrahim
 
-# Abdelhamid Ibrahim — Software Engineer
+### Software Engineer | Founder of Cyber Code
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=Software+Engineer;Front-End+%26+Back-End+Developer;Building+Web+Platforms+%26+Tools;Teaching+Programming+in+Arabic;Cybersecurity+Awareness+%26+Ethical+Hacking)](https://github.com/abdelhmid2)
+Building systems, applications and e-commerce stores that make a difference
 
-[![GitHub](https://img.shields.io/badge/GitHub-abdelhmid2-181717?logo=github)](https://github.com/abdelhmid2)
-[![Profile Views](https://komarev.com/ghpvc/?username=abdelhmid2&color=0ea5e9&style=flat)](https://github.com/abdelhmid2)
-[![Followers](https://img.shields.io/github/followers/abdelhmid2?label=Followers&style=social)](https://github.com/abdelhmid2?tab=followers)
-
-**Software Engineer · Front-End & Back-End Developer · Web Platforms · Arabic Programming Education · Cybersecurity Awareness**
+[![Website](https://img.shields.io/badge/Website-cybercode.eu.cc-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cybercode.eu.cc)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-01503390381-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201503390381)
+[![Email](https://img.shields.io/badge/Email-info@cybercode.eu.cc-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@cybercode.eu.cc)
 
 </div>
 
----
+## About Me
 
-## 👋 About Me
+```text
+name      : "Abdelhamid Ibrahim"
+role      : "Software Engineer | Founder of Cyber Code"
+focus     : "Systems, Applications and E-commerce Stores"
+mindset   : "Build. Ship. Improve. Repeat."
+mission   : "I turn ideas into fast, polished and reliable digital products."
+```
 
-I'm **Abdelhamid Ibrahim**, a Software Engineer who builds **web platforms, tools and learning experiences** — from the interface to the back end. I care about clean, practical software that real people can use, and about making programming easier to learn in Arabic.
+## What I Build
 
-- 🔭 **Currently working on:** web platforms and tools, Arabic programming-education projects, and cybersecurity-awareness content
-- 🌱 **Currently learning:** deeper back-end patterns, security fundamentals, and modern front-end best practices
-- 🎯 **Focused on:** quality, clarity, and shipping useful products — not just code
-- 💬 **Ask me about:** web development, learning to code in Arabic, and staying safe online
-- 📫 **Reach me on GitHub:** [https://github.com/abdelhmid2](https://github.com/abdelhmid2)
+- Business systems that organize work and save time
+- Web applications with premium UI/UX and smooth motion
+- E-commerce stores ready to sell from day one
 
----
+## Tech Stack
 
-## 🚀 What I'm Working On
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-| Area | What I'm Building |
-| --- | --- |
-| 🌐 **Web Platforms** | Full-stack web platforms and tools — front-end and back-end |
-| 📚 **Arabic Programming Education** | Learning platforms and content that teach programming in Arabic, step by step |
-| 🤖 **Bots & Automation** | Telegram bots and practical automation tools |
-| 🛡️ **Cybersecurity Awareness** | Educational content on online safety and ethical hacking |
+## Featured Work
 
----
+### Cyber Code
+Company website with strong colours, 3D motion and real images, live on its own domain.
+https://cybercode.eu.cc
 
-## 🎯 Focus Areas
-
-| Focus | What I Do | Why It Matters |
-| --- | --- | --- |
-| **🌐 Web Development** | Build responsive, modern web applications and platforms | Great products start with great, usable software |
-| **📚 Arabic Programming Education** | Create Arabic learning resources and platforms for new developers | Programming should be accessible to Arabic speakers |
-| **🛡️ Cybersecurity Awareness / Ethical Hacking Education** | Teach security fundamentals, safe practices, and ethical hacking concepts | Awareness is the first line of defence online |
-
----
-
-## 🛠️ Tech Stack
-
-### Languages & Tools
-
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,git,github,vscode,linux&theme=light)](https://skillicons.dev)
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-
-### Stack at a Glance
-
-| Area | Technologies |
-| --- | --- |
-| **Front-End** | HTML5 · CSS3 · JavaScript · TypeScript · React |
-| **Back-End** | Node.js · Python |
-| **Tools & Platforms** | Git · GitHub · VS Code · Linux |
-| **Currently Building With** | TypeScript, JavaScript, Python, and modern web tooling |
-
----
-
-## 📊 GitHub Stats
+### خد فطيرك
+Interactive Egyptian pie restaurant website with a build-your-own pie experience and live pricing.
 
 <div align="center">
 
-![Abdelhamid's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdelhmid2&show_icons=true&theme=tokyonight)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=abdelhmid2&theme=tokyonight)
-
-</div>
-
----
-
-## 📌 Projects
-
-> 🔒 Most of my projects are currently **private / work in progress** — including web platforms, Arabic programming-education platforms, and automation tools. New public work will appear here as it ships.
-
----
-
-## 🤝 Connect With Me
-
-The best way to reach me is through GitHub:
-
-- 💻 **GitHub:** [https://github.com/abdelhmid2](https://github.com/abdelhmid2)
-
----
-
-<div align="center">
-
-⭐ **If you like what I build, follow me on GitHub — and check back for new projects.**
-
-*Software Engineer | Front-End & Back-End | Web Platforms & Tools | Arabic Programming Education | Cybersecurity Awareness*
+**Cyber Code — برمجيات تصنع الفرق**
 
 </div>
