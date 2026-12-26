@@ -39,15 +39,6 @@ mission   : "I turn ideas into fast, polished and reliable digital products."
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## Featured Work
-
-### Cyber Code
-Company website with strong colours, 3D motion and real images, live on its own domain.
-https://cybercode.eu.cc
-
-### خد فطيرك
-Interactive Egyptian pie restaurant website with a build-your-own pie experience and live pricing.
-
 <div align="center">
 
 **Cyber Code — برمجيات تصنع الفرق**
