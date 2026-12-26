@@ -1,46 +1,48 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.svg" alt="Abdelhamid Ibrahim — Software Engineer, Founder of Cyber Code" width="100%" />
+</p>
 
-# Abdelhamid Ibrahim
-
-### Software Engineer | Founder of Cyber Code
-
-Building systems, applications and e-commerce stores that make a difference
-
-[![Website](https://img.shields.io/badge/Website-cybercode.eu.cc-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cybercode.eu.cc)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-01503390381-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201503390381)
-[![Email](https://img.shields.io/badge/Email-info@cybercode.eu.cc-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@cybercode.eu.cc)
-
-</div>
+<p align="center">
+  <a href="https://cybercode.eu.cc"><img src="https://img.shields.io/badge/Website-cybercode.eu.cc-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://wa.me/201503390381"><img src="https://img.shields.io/badge/WhatsApp-Chat-22c55e?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="mailto:info@cybercode.eu.cc"><img src="https://img.shields.io/badge/Email-info@cybercode.eu.cc-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ## About Me
 
-```text
-name      : "Abdelhamid Ibrahim"
-role      : "Software Engineer | Founder of Cyber Code"
-focus     : "Systems, Applications and E-commerce Stores"
-mindset   : "Build. Ship. Improve. Repeat."
-mission   : "I turn ideas into fast, polished and reliable digital products."
+```ts
+const developer = {
+  name: "Abdelhamid Ibrahim",
+  role: "Software Engineer",
+  founder: "Cyber Code",
+  focus: [
+    "Business Systems",
+    "Web Applications",
+    "E-commerce Stores",
+  ],
+  passion: "Building digital products that create real impact",
+};
 ```
 
 ## What I Build
 
-- Business systems that organize work and save time
-- Web applications with premium UI/UX and smooth motion
-- E-commerce stores ready to sell from day one
+<p align="center">
+  <img src="assets/cards.svg" alt="Business Systems, Web Applications and E-commerce Stores" width="100%" />
+</p>
 
 ## Tech Stack
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
-<div align="center">
-
-**Cyber Code — برمجيات تصنع الفرق**
-
-</div>
+<p align="center">
+  <img src="assets/footer.svg" alt="Cyber Code — Build, Create, Innovate" width="100%" />
+</p>
